@@ -1,0 +1,2 @@
+# Beaming-
+Ixexyt beam method 
